@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "1063543066743",
+    "project_id": "dafit-f78e5",
+    "storage_bucket": "dafit-f78e5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1063543066743:android:9ff9469d8806041ac67672",
+        "android_client_info": {
+          "package_name": "com.appsindevelopers.health_habit_assistant"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1063543066743-89ipc9k747abk5mja5mldd8aitd5k1vb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgq56fC57bFNWtR_oe10xqQ8uxm4q2W88"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1063543066743-89ipc9k747abk5mja5mldd8aitd5k1vb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1063543066743-90j92s5gf01nth81t17vpu3hdt3uuf31.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.appsindevelopers.healthHabitAssistant"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
